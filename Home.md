@@ -1,2 +1,3 @@
+![](https://github.com/higgsj82/Bumpify/blob/master/small-logo.png)
 # Welcome to the Bumpify wiki!
 
