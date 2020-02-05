@@ -126,14 +126,14 @@
             26: {
                 id: 26,
                 title: 'Kitty Kat',
-                audioUrl: 'www.audio.com/222',
+                audioUrl: 'www.music.com/222',
                 albumId: 28,
                 artistId: 128
             },
             4293: {
                 id: 4293,
                 title: 'Cuz I Love You',
-                audioUrl: 'www.audio.com/333',
+                audioUrl: 'www.music.com/333',
                 albumId: 683,
                 artistId: 35
             }
