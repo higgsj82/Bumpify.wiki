@@ -11,3 +11,9 @@
 |  /album/:id     |  album show page                      |
 |                 |                                       |
 # Backend Routes
+### Users
+| Route                 | Purpose           |
+|-----------------------|-------------------|
+| POST /api/users       | creating new user |
+| PATCH /api/users/:id  | editing user info |
+| DELETE /api/users/:id | delete account    |
