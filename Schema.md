@@ -47,7 +47,6 @@ has_many :likes, as: => likeable
 |:-----------:|:--------:|:---------------------:|
 | id          | integer  | primary key           |
 | song_name   | string   | not null, indexed     |
-| artist_id   | integer  | not null, foreign key |
 | album_id    | string   | foreign key           |
 | created_at  | datetime | not null              |
 | updated_at  | datetime | not null              |
