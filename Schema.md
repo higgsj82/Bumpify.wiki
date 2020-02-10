@@ -81,6 +81,7 @@ belongs_to :playlist
 |  Column Name  | Datatype |       Specifics       |
 |:-------------:|:--------:|:---------------------:|
 | id            | integer  | primary key           |
+| user_id       | integer  | not null, foreign key |
 | likeable_id   | integer  | not null, foreign key |
 | likeable_type | string   | not null              |
 | created_at    | datetime | not null              |
