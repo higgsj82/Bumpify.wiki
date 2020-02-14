@@ -15,7 +15,7 @@ Bumpify is where music lovers come alive! Users can follow artists, playlists, a
 | updated_at      | datetime | not null            |
 ```ruby
 has_many :playlists
-has_many :follows, :as => :followable
+has_many :follows, as: :followable
 ```
 ## Artists Table
 | Column name | Datatype |     Specifics     |
@@ -28,7 +28,7 @@ has_many :follows, :as => :followable
 ```ruby
 has_many :albums
 has_many :songs
-has_many :follows, :as => :followable
+has_many :follows, as: :followable
 ```
 ## Albums Table
 | Column Name | Datatype |       Specifics       |
@@ -40,7 +40,7 @@ has_many :follows, :as => :followable
 | updated_at  | datetime | not null              |
 ```ruby
 belongs_to :artist
-has_many :likes, as: => likeable
+has_many :likes, as: :likeable
 ```
 ## Songs Table
 | Column Name | Datatype |       Specifics       |
@@ -52,7 +52,7 @@ has_many :likes, as: => likeable
 | updated_at  | datetime | not null              |
 ```ruby
 belongs_to :artist
-has_many :likes, as: => likeable
+has_many :likes, as: :likeable
 ```
 ## Playlists Table
 | Column Name | Datatype |      Specifics        |
@@ -63,8 +63,9 @@ has_many :likes, as: => likeable
 | created_at  | datetime | not null              |
 | updated_at  | datetime | not null              |
 ```ruby
+belongs_to :user
 has_many :songs
-has_many :follows, :as => :followable
+has_many :follows, as: :followable
 ```
 ## Playlist Songs Table (Joins)
 | Column Name | Datatype |       Specifics       |
@@ -87,7 +88,7 @@ belongs_to :playlist
 | created_at    | datetime | not null              |
 | updated_at    | datetime | not null              |
 ```ruby
-belongs_to :likeable, :polymorphic => true
+belongs_to :likeable, polymorphic: true
 ```
 ## Follows Table (Polymorphic)
 |   Column Name   | Datatype |       Specifics       |
@@ -99,5 +100,5 @@ belongs_to :likeable, :polymorphic => true
 | created_at      | datetime | not null              |
 | updated_at      | datetime | not null              |
 ```ruby
-belongs_to :followable, :polymorphic => true
+belongs_to :followable, polymorphic: true
 ```
