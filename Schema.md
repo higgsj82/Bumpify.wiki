@@ -3,7 +3,7 @@ Bumpify is where music lovers come alive! Users can follow artists, playlists, a
 
 ## Users Table
 |   Column Name   | Datatype |      Specifics      |
-|:---------------:|:--------:|:-------------------:|
+|:---------------|:--------|:-------------------|
 | id              | integer  | primary key         |
 | email           | string   | not null, unique    |
 | preferred_name  | string   | not null            |
