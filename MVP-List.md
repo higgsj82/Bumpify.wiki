@@ -11,8 +11,8 @@ Stores passwords safely using BCrypt and other safety practices
 Users can create, view, edit, delete and share playlists
 Users liked songs and albums will be added to their 'Liked Songs' playlist
 ### 4. Search Bar
-Retrieves artists, albums, songs or playlists that match search query
-User may opt to only search for songs in their personal library
+Retrieves artists, albums, songs or playlists that match the 
+given search query.
 ### 5. Continuous play while navigating site
 Bumpify API fetches User requests in the background as User interacts with site
 Audio bar at bottom of window displays track info and playback controls at all times
